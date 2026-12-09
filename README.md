@@ -21,5 +21,5 @@ The **Swate Template Registry** is a tool for managing templates used in Swate. 
 
 ## 🤝 Contributing
 
-For contributing Swate templates, please check out the [contribution guide](https://nfdi4plants.github.io/nfdi4plants.knowledgebase/swate/swate-template-contribution/) in the DataPLANT knowledgebase.
+For contributing Swate templates, please check out the [contribution guide](https://nfdi4plants.github.io/nfdi4plants.knowledgebase/arcitisa/template-contribution/) in the DataPLANT knowledgebase.
 For contributing to the STR service, check out this [contribution guide](.github/CONTRIBUTING.md).
